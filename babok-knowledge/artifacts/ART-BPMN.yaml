@@ -1,0 +1,44 @@
+id: ART-BPMN
+
+name: BPMN Process Model
+
+category: process_model
+
+purpose: >
+  Represent operational workflows
+  and actor interactions visually.
+
+mandatory_sections:
+  - process_scope
+  - actors
+  - start_event
+  - activities
+  - gateways
+  - end_events
+
+validation_rules:
+  - process_has_start_and_end
+  - all_gateways_have_conditions
+  - flows_reachable
+
+quality_criteria:
+  - readable
+  - logically_consistent
+  - exception_aware
+
+traceability_rules:
+  - linked_to_use_cases
+  - linked_to_business_rules
+
+common_failure_patterns:
+  - orphan_activities
+  - missing_exception_paths
+  - unclear_gateway_logic
+
+automation_potential:
+  process_generation: high
+  bottleneck_detection: medium
+
+recommended_ai_skills:
+  - SKILL-BPMN-GENERATOR
+  - SKILL-PROCESS-VALIDATOR

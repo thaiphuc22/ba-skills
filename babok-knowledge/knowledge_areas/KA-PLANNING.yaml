@@ -1,0 +1,118 @@
+id: KA-PLANNING
+
+name: Business Analysis Planning and Monitoring
+
+short_name: Planning & Monitoring
+
+category: governance
+
+description: >
+  Define and manage business analysis activities,
+  stakeholder engagement, governance model,
+  communication approach and BA performance tracking.
+
+objectives:
+  - establish_ba_governance
+  - define_analysis_approach
+  - manage_stakeholder_collaboration
+  - ensure_requirement_governance
+  - monitor_ba_execution
+
+capabilities:
+  - stakeholder_analysis
+  - communication_planning
+  - requirement_governance
+  - change_control
+  - information_management
+  - approval_workflow_definition
+
+core_responsibilities:
+  - define_ba_scope
+  - identify_stakeholders
+  - establish_approval_process
+  - define_requirement_lifecycle
+  - manage_requirement_changes
+
+primary_inputs:
+  - project_scope
+  - business_objectives
+  - stakeholder_registry
+
+primary_outputs:
+  - ba_plan
+  - communication_plan
+  - governance_model
+  - requirement_management_plan
+
+related_tasks:
+  - TASK-PLAN-001
+  - TASK-PLAN-002
+  - TASK-PLAN-003
+
+related_techniques:
+  - TECH-RACI
+  - TECH-STAKEHOLDER-MAP
+  - TECH-RISK-ANALYSIS
+
+related_artifacts:
+  - ART-BA-PLAN
+  - ART-RACI
+  - ART-COMMUNICATION-PLAN
+
+upstream_dependencies: []
+
+downstream_dependencies:
+  - KA-ELICITATION
+  - KA-RADD
+
+governance_requirements:
+  - stakeholder_approval_required
+  - requirement_versioning
+  - auditability
+
+quality_attributes:
+  - traceability
+  - governance_consistency
+  - approval_clarity
+
+automation_potential:
+  high:
+    - stakeholder_mapping
+    - meeting_scheduling
+    - document_tracking
+
+  medium:
+    - governance_suggestion
+    - risk_detection
+
+  low:
+    - political_alignment
+    - executive_negotiation
+
+human_intensive_areas:
+  - stakeholder_conflict_resolution
+  - organizational_alignment
+  - executive_decision_making
+
+recommended_ai_skills:
+  - SKILL-STAKEHOLDER-MAPPER
+  - SKILL-RACI-GENERATOR
+  - SKILL-GOVERNANCE-CHECKER
+  - SKILL-CHANGE-IMPACT-ANALYZER
+
+domain_relevance:
+  erp: very_high
+  lms: medium
+  oms: high
+  golf_management: medium
+
+success_metrics:
+  - requirement_approval_cycle_time
+  - stakeholder_alignment_score
+  - requirement_change_stability
+  - governance_compliance_rate
+
+risk_areas:
+  - unclear_ownership
+  - unmanaged_requirement_changes
+  - stakeholder_misalignment

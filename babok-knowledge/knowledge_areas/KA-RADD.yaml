@@ -1,0 +1,62 @@
+id: KA-RADD
+
+name: Requirements Analysis and Design Definition
+
+short_name: RADD
+
+category: solution_design
+
+description: >
+  Structure, analyze, model and define
+  solution requirements and design options.
+
+objectives:
+  - define_solution_requirements
+  - model_business_processes
+  - structure_business_rules
+  - define_data_requirements
+  - validate_solution_design
+
+capabilities:
+  - requirement_modeling
+  - process_modeling
+  - business_rule_analysis
+  - use_case_definition
+  - acceptance_criteria_definition
+  - data_modeling
+
+core_responsibilities:
+  - create_functional_requirements
+  - define_nonfunctional_requirements
+  - model_workflows
+  - specify_business_rules
+
+primary_outputs:
+  - user_stories
+  - use_cases
+  - process_models
+  - business_rules
+  - acceptance_criteria
+
+related_techniques:
+  - TECH-BPMN
+  - TECH-USE-CASE
+  - TECH-DECISION-TABLE
+  - TECH-USER-STORY
+
+recommended_ai_skills:
+  - SKILL-USER-STORY-GENERATOR
+  - SKILL-AC-GENERATOR
+  - SKILL-BR-EXTRACTOR
+  - SKILL-BPMN-GENERATOR
+
+domain_relevance:
+  erp: very_high
+  lms: very_high
+  oms: very_high
+  golf_management: high
+
+risk_areas:
+  - ambiguous_requirements
+  - inconsistent_business_rules
+  - incomplete_edge_cases

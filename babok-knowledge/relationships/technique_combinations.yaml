@@ -1,0 +1,13 @@
+TECH-BPMN:
+  complements:
+    - TECH-DECISION-TABLE
+    - TECH-USE-CASE
+
+TECH-USE-CASE:
+  complements:
+    - TECH-USER-STORY
+    - TECH-DECISION-TABLE
+
+TECH-DECISION-TABLE:
+  complements:
+    - TECH-BPMN

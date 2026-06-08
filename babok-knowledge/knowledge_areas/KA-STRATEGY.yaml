@@ -1,0 +1,35 @@
+id: KA-STRATEGY
+
+name: Strategy Analysis
+
+short_name: Strategy
+
+category: business_strategy
+
+description: >
+  Analyze enterprise needs, define future state,
+  identify capability gaps and recommend change strategy.
+
+objectives:
+  - define_business_need
+  - assess_current_state
+  - define_future_state
+  - identify_capability_gap
+  - recommend_change_strategy
+
+capabilities:
+  - capability_analysis
+  - gap_analysis
+  - root_cause_analysis
+  - solution_assessment
+  - risk_assessment
+
+recommended_ai_skills:
+  - SKILL-GAP-ANALYZER
+  - SKILL-CAPABILITY-MAPPER
+  - SKILL-SOLUTION-RECOMMENDER
+
+domain_relevance:
+  erp: very_high
+  lms: medium
+  oms: high

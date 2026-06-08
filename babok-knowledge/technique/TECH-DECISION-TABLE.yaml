@@ -1,0 +1,120 @@
+id: TECH-DECISION-TABLE
+
+name: Decision Table
+
+category: business_rule_modeling
+
+purpose: >
+  Structure conditional business logic
+  into normalized decision matrices.
+
+problem_types:
+  - eligibility_rules
+  - pricing_logic
+  - validation_logic
+  - approval_rules
+  - routing_logic
+
+best_used_for:
+  - complex_conditions
+  - multiple_rule_combinations
+  - policy_driven_logic
+
+not_recommended_for:
+  - sequential_workflows
+  - ui_navigation
+  - data_relationships
+
+knowledge_areas:
+  - KA-RADD
+
+compatible_tasks:
+  - TASK-RADD-001
+
+required_inputs:
+  - policy_documents
+  - business_rules
+  - validation_conditions
+
+produced_outputs:
+  - decision_tables
+  - rule_catalogs
+  - validation_matrix
+
+reasoning_patterns:
+  - identify_conditions
+  - normalize_conditions
+  - identify_actions
+  - detect_rule_overlap
+  - detect_missing_combinations
+
+execution_steps:
+  - extract_conditions
+  - identify_possible_values
+  - enumerate_combinations
+  - map_actions
+  - detect_conflicts
+  - validate_coverage
+
+decision_logic:
+  use_when:
+    - conditions_exceed_three_variables
+    - policy_logic_complex
+    - rule_consistency_required
+
+  avoid_when:
+    - workflow_is_linear
+    - logic_is_trivial
+
+validation_rules:
+  - no_duplicate_rules
+  - no_conflicting_actions
+  - all_combinations_accounted_for
+
+strengths:
+  - strong_rule_consistency
+  - excellent_for_validation_logic
+  - easy_gap_detection
+
+limitations:
+  - difficult_for_large_condition_sets
+  - weak_visual_workflow_representation
+
+common_failure_patterns:
+  - hidden_conditions
+  - overlapping_rules
+  - missing_edge_cases
+
+automation_potential:
+  rule_extraction: very_high
+  conflict_detection: very_high
+  coverage_analysis: high
+
+human_judgment_areas:
+  - policy_interpretation
+  - legal_compliance_review
+
+recommended_ai_skills:
+  - SKILL-BR-EXTRACTOR
+  - SKILL-RULE-CONFLICT-DETECTOR
+  - SKILL-DECISION-TABLE-GENERATOR
+
+compatible_techniques:
+  - TECH-BPMN
+  - TECH-USE-CASE
+
+artifact_outputs:
+  - ART-DECISION-TABLE
+  - ART-BUSINESS-RULE
+
+domain_specialization:
+  erp:
+    importance: very_high
+
+  oms:
+    importance: very_high
+
+  insurance:
+    importance: very_high
+
+complexity_level: medium_high

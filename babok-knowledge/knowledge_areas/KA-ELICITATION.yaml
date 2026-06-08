@@ -1,0 +1,118 @@
+id: KA-ELICITATION
+
+name: Elicitation and Collaboration
+
+short_name: Elicitation
+
+category: discovery
+
+description: >
+  Discover, validate and communicate stakeholder
+  needs, expectations, constraints and business context.
+
+objectives:
+  - discover_business_needs
+  - clarify_requirements
+  - validate_stakeholder_expectations
+  - identify_constraints
+  - build_shared_understanding
+
+capabilities:
+  - interview_management
+  - workshop_facilitation
+  - requirement_discovery
+  - requirement_confirmation
+  - collaboration_management
+  - meeting_summarization
+
+core_responsibilities:
+  - conduct_interviews
+  - facilitate_requirement_workshops
+  - capture_requirements
+  - validate_requirement_understanding
+  - manage_open_questions
+
+primary_inputs:
+  - stakeholder_registry
+  - business_problem_statement
+  - current_process_documents
+
+primary_outputs:
+  - elicitation_notes
+  - discovered_requirements
+  - open_questions
+  - meeting_summaries
+
+related_tasks:
+  - TASK-ELICIT-001
+  - TASK-ELICIT-002
+  - TASK-ELICIT-003
+
+related_techniques:
+  - TECH-INTERVIEW
+  - TECH-BRAINSTORMING
+  - TECH-WORKSHOP
+  - TECH-OBSERVATION
+
+related_artifacts:
+  - ART-ELICITATION-NOTES
+  - ART-MEETING-SUMMARY
+  - ART-QUESTION-LIST
+
+upstream_dependencies:
+  - KA-PLANNING
+
+downstream_dependencies:
+  - KA-RADD
+  - KA-LIFECYCLE
+
+governance_requirements:
+  - requirement_confirmation_required
+  - stakeholder_traceability
+
+quality_attributes:
+  - completeness
+  - clarity
+  - stakeholder_alignment
+
+automation_potential:
+  high:
+    - meeting_transcription
+    - action_item_extraction
+    - requirement_extraction
+    - summary_generation
+
+  medium:
+    - elicitation_question_generation
+    - ambiguity_detection
+
+  low:
+    - stakeholder_emotion_analysis
+    - conflict_mediation
+
+human_intensive_areas:
+  - workshop_facilitation
+  - stakeholder_negotiation
+  - political_sensitivity_management
+
+recommended_ai_skills:
+  - SKILL-REQUIREMENT-EXTRACTOR
+  - SKILL-MEETING-SUMMARIZER
+  - SKILL-QUESTION-GENERATOR
+  - SKILL-CONFLICT-DETECTOR
+
+domain_relevance:
+  erp: very_high
+  lms: high
+  oms: very_high
+  golf_management: high
+
+success_metrics:
+  - requirement_clarity_score
+  - elicitation_cycle_time
+  - stakeholder_confirmation_rate
+
+risk_areas:
+  - incomplete_requirements
+  - hidden_assumptions
+  - conflicting_expectations

@@ -1,0 +1,18 @@
+ART-BRD:
+  downstream:
+    - ART-FRD
+    - ART-USER-STORY
+
+ART-USER-STORY:
+  downstream:
+    - ART-ACCEPTANCE-CRITERIA
+    - ART-TEST-CASE
+
+ART-BUSINESS-RULE:
+  downstream:
+    - ART-DECISION-TABLE
+    - ART-TEST-CASE
+
+ART-USE-CASE:
+  downstream:
+    - ART-BPMN

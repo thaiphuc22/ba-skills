@@ -1,0 +1,57 @@
+id: TASK-LIFECYCLE-001
+
+name: Manage Requirements Traceability
+
+knowledge_area: KA-LIFECYCLE
+
+purpose: >
+  Maintain end-to-end linkage between
+  business goals, requirements, implementation
+  and testing artifacts.
+
+business_value:
+  - improve_change_management
+  - reduce_impact_risk
+  - ensure_requirement_coverage
+
+trigger_conditions:
+  - requirement_created
+  - requirement_changed
+  - test_case_updated
+
+inputs:
+  - business_requirements
+  - functional_requirements
+  - user_stories
+  - test_cases
+
+outputs:
+  - traceability_matrix
+  - impact_analysis_report
+  - dependency_graph
+
+execution_steps:
+  - identify_requirement_relations
+  - map_dependencies
+  - detect_orphan_requirements
+  - update_traceability_matrix
+  - analyze_change_impact
+
+validation_rules:
+  - every_fr_has_business_goal
+  - every_story_has_test_case
+  - no_orphan_requirements
+
+related_skills:
+  - SKILL-TRACEABILITY-BUILDER
+  - SKILL-DEPENDENCY-DETECTOR
+  - SKILL-IMPACT-ANALYZER
+
+completion_criteria:
+  - full_traceability_coverage
+  - impact_analysis_completed
+
+risk_patterns:
+  - missing_linkage
+  - stale_traceability
+  - hidden_dependencies

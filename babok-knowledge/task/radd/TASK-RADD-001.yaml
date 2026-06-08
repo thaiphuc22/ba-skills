@@ -1,0 +1,118 @@
+id: TASK-RADD-001
+
+name: Specify and Model Requirements
+
+knowledge_area: KA-RADD
+
+purpose: >
+  Transform discovered business needs into
+  structured, analyzable and implementable requirements.
+
+business_value:
+  - reduce_requirement_ambiguity
+  - improve_development_accuracy
+  - enable_traceability
+
+trigger_conditions:
+  - elicitation_completed
+  - requirements_approved_for_modeling
+
+preconditions:
+  - stakeholder_requirements_available
+  - business_scope_confirmed
+
+inputs:
+  - elicitation_notes
+  - stakeholder_requirements
+  - business_rules
+  - process_notes
+
+outputs:
+  - functional_requirements
+  - nonfunctional_requirements
+  - use_cases
+  - process_models
+  - business_rule_catalog
+  - acceptance_criteria
+
+output_artifacts:
+  - ART-USE-CASE
+  - ART-USER-STORY
+  - ART-BPMN
+  - ART-BUSINESS-RULE
+  - ART-ACCEPTANCE-CRITERIA
+
+execution_steps:
+  - classify_requirements
+  - identify_entities
+  - model_business_processes
+  - define_business_rules
+  - generate_use_cases
+  - define_acceptance_criteria
+  - validate_requirement_consistency
+
+decision_points:
+  - conflicting_rules_detected
+  - missing_edge_cases
+  - undefined_actor_behavior
+
+validation_rules:
+  - requirements_are_atomic
+  - requirements_are_testable
+  - business_rules_are_consistent
+  - all_requirements_traceable
+
+completion_criteria:
+  - requirements_structured
+  - edge_cases_documented
+  - acceptance_criteria_defined
+
+failure_conditions:
+  - ambiguous_requirements
+  - duplicate_logic
+  - missing_exception_flows
+
+related_techniques:
+  - TECH-BPMN
+  - TECH-USE-CASE
+  - TECH-DECISION-TABLE
+  - TECH-USER-STORY
+
+related_skills:
+  - SKILL-REQ-CLASSIFIER
+  - SKILL-USECASE-GENERATOR
+  - SKILL-BR-EXTRACTOR
+  - SKILL-AC-GENERATOR
+  - SKILL-BPMN-GENERATOR
+
+upstream_tasks:
+  - TASK-ELICIT-001
+
+downstream_tasks:
+  - TASK-LIFECYCLE-001
+  - TASK-SOLUTION-EVAL-001
+
+automation_feasibility:
+  modeling: high
+  rule_extraction: high
+  edge_case_detection: medium
+  architectural_tradeoff: low
+
+human_review_required: true
+
+confidence_threshold: 0.85
+
+governance_requirements:
+  - traceability_required
+  - approval_required
+  - versioning_required
+
+metrics:
+  - requirement_defect_rate
+  - ambiguity_density
+  - edge_case_coverage
+
+risk_patterns:
+  - inconsistent_business_rules
+  - incomplete_acceptance_criteria
+  - hidden_dependencies

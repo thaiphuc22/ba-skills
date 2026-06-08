@@ -1,0 +1,47 @@
+id: TECH-USE-CASE
+
+name: Use Case
+
+category: interaction_modeling
+
+purpose: >
+  Describe interactions between actors
+  and system behaviors to achieve business goals.
+
+problem_types:
+  - actor_interaction
+  - feature_behavior
+  - functional_requirements
+
+best_used_for:
+  - system_interactions
+  - user_goal_modeling
+  - exception_flows
+  - actor_permissions
+
+not_recommended_for:
+  - complex_business_rules
+  - process_optimization
+
+reasoning_patterns:
+  - identify_actor
+  - identify_goal
+  - define_main_flow
+  - define_alternative_flows
+  - define_exceptions
+
+validation_rules:
+  - actor_defined
+  - business_goal_defined
+  - flows_testable
+  - exceptions_documented
+
+automation_potential:
+  usecase_generation: high
+  actor_extraction: high
+  edge_case_detection: medium
+
+recommended_ai_skills:
+  - SKILL-USECASE-GENERATOR
+  - SKILL-ACTOR-DETECTOR
+  - SKILL-EDGECASE-DETECTOR

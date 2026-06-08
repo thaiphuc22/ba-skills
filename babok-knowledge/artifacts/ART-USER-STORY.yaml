@@ -1,0 +1,139 @@
+id: ART-USER-STORY
+
+name: User Story
+
+category: agile_requirement
+
+purpose: >
+  Represent user-centric functional requirements
+  in lightweight incremental delivery format.
+
+business_value:
+  - improve_delivery_alignment
+  - support_agile_execution
+  - simplify_requirement_communication
+
+knowledge_areas:
+  - KA-RADD
+  - KA-LIFECYCLE
+
+compatible_tasks:
+  - TASK-RADD-001
+  - TASK-LIFECYCLE-001
+
+compatible_techniques:
+  - TECH-USER-STORY
+
+mandatory_sections:
+  - story_id
+  - title
+  - actor
+  - goal
+  - business_value
+  - acceptance_criteria
+
+optional_sections:
+  - assumptions
+  - dependencies
+  - notes
+  - ui_reference
+
+required_fields:
+  story_id:
+    type: string
+
+  actor:
+    type: string
+
+  goal:
+    type: string
+
+  business_value:
+    type: string
+
+validation_rules:
+  - follows_user_story_template
+  - actor_defined
+  - business_value_present
+  - acceptance_criteria_present
+  - satisfies_INVEST
+
+quality_criteria:
+  - atomic
+  - testable
+  - unambiguous
+  - independent
+
+traceability_rules:
+  - linked_to_business_requirement
+  - linked_to_epic
+  - linked_to_test_cases
+
+governance_requirements:
+  - versioning_required
+  - approval_required
+
+input_dependencies:
+  - elicitation_notes
+  - stakeholder_requirements
+
+output_dependencies:
+  - acceptance_test_cases
+  - sprint_backlog
+
+related_artifacts:
+  - ART-ACCEPTANCE-CRITERIA
+  - ART-TEST-CASE
+
+generation_patterns:
+  - identify_actor
+  - identify_goal
+  - identify_business_value
+  - derive_acceptance_criteria
+
+common_failure_patterns:
+  - technical_task_disguised_as_story
+  - missing_business_value
+  - oversized_story
+  - vague_acceptance_criteria
+
+automation_potential:
+  story_generation: very_high
+  duplicate_detection: high
+  INVEST_validation: high
+
+human_review_areas:
+  - business_priority
+  - delivery_scope
+  - stakeholder_alignment
+
+recommended_ai_skills:
+  - SKILL-USER-STORY-GENERATOR
+  - SKILL-INVEST-VALIDATOR
+  - SKILL-STORY-SPLITTER
+
+storage_strategy:
+  primary_store: relational_db
+  indexing:
+    - actor
+    - module
+    - sprint
+
+versioning_strategy:
+  semantic_versioning
+
+approval_workflow:
+  - draft
+  - ba_review
+  - po_approval
+  - ready_for_dev
+
+metrics:
+  - story_rejection_rate
+  - ambiguity_score
+  - story_completion_rate
+
+domain_specialization:
+  erp:
+    additional_fields:
+      - approval_matrix

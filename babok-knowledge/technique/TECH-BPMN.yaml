@@ -1,0 +1,144 @@
+id: TECH-BPMN
+
+name: Business Process Model and Notation
+
+category: process_modeling
+
+purpose: >
+  Visualize operational workflows,
+  process interactions and execution flows.
+
+problem_types:
+  - workflow_analysis
+  - process_optimization
+  - operational_modeling
+  - approval_flow_analysis
+
+best_used_for:
+  - multi_actor_processes
+  - operational_workflows
+  - exception_flows
+  - approval_chains
+  - handoff_analysis
+
+not_recommended_for:
+  - simple_validation_rules
+  - data_relationship_modeling
+  - ui_behavior_definition
+
+knowledge_areas:
+  - KA-RADD
+  - KA-STRATEGY
+
+compatible_tasks:
+  - TASK-RADD-001
+  - TASK-STRATEGY-001
+
+required_inputs:
+  - process_descriptions
+  - stakeholder_interactions
+  - workflow_steps
+  - exception_scenarios
+
+produced_outputs:
+  - process_models
+  - swimlane_diagrams
+  - exception_flow_maps
+
+reasoning_patterns:
+  - identify_actors
+  - identify_events
+  - sequence_activities
+  - detect_decision_points
+  - identify_parallelism
+  - map_exception_flows
+
+execution_steps:
+  - identify_process_scope
+  - identify_actors
+  - identify_start_event
+  - define_main_flow
+  - define_decision_gateways
+  - define_exception_flows
+  - validate_sequence_consistency
+
+decision_logic:
+  use_when:
+    - workflow_complexity_high
+    - multiple_roles_involved
+    - approval_process_exists
+
+  avoid_when:
+    - logic_is_purely_conditional
+    - interaction_is_ui_focused
+
+validation_rules:
+  - every_process_has_start_event
+  - every_process_has_end_event
+  - gateways_have_conditions
+  - flows_are_reachable
+
+strengths:
+  - strong_operational_visibility
+  - good_for_cross_team_alignment
+  - supports_exception_modeling
+
+limitations:
+  - weak_for_business_rule_details
+  - weak_for_data_modeling
+  - diagrams_can_become_large
+
+common_failure_patterns:
+  - overmodeling
+  - missing_exception_paths
+  - unclear_gateway_conditions
+
+automation_potential:
+  process_extraction: high
+  flow_generation: high
+  exception_detection: medium
+  optimization_recommendation: medium
+
+human_judgment_areas:
+  - operational_tradeoffs
+  - organizational_politics
+  - process_simplification
+
+recommended_ai_skills:
+  - SKILL-BPMN-GENERATOR
+  - SKILL-PROCESS-ANALYZER
+  - SKILL-BOTTLENECK-DETECTOR
+
+compatible_techniques:
+  - TECH-USE-CASE
+  - TECH-DECISION-TABLE
+  - TECH-ROOT-CAUSE
+
+artifact_outputs:
+  - ART-BPMN
+  - ART-PROCESS-SPECIFICATION
+
+domain_specialization:
+  erp:
+    importance: very_high
+
+  oms:
+    importance: very_high
+
+  lms:
+    importance: medium
+
+complexity_level: medium
+
+confidence_scoring:
+  high_confidence_conditions:
+    - structured_process_input
+    - clearly_defined_actors
+
+  low_confidence_conditions:
+    - ambiguous_workflows
+    - undocumented_exceptions
+
+governance_requirements:
+  - stakeholder_validation_required
+  - versioning_required

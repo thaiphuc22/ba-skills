@@ -1,0 +1,35 @@
+id: ART-RTM
+
+name: Requirement Traceability Matrix
+
+category: governance
+
+purpose: >
+  Maintain end-to-end requirement linkage
+  across analysis, implementation and testing.
+
+mandatory_sections:
+  - business_requirement
+  - functional_requirement
+  - user_story
+  - test_case
+  - implementation_reference
+
+validation_rules:
+  - no_orphan_requirements
+  - every_story_has_test_case
+  - all_links_valid
+
+quality_criteria:
+  - full_coverage
+  - updated_status
+  - impact_visibility
+
+automation_potential:
+  linkage_generation: very_high
+  orphan_detection: high
+  impact_analysis: high
+
+recommended_ai_skills:
+  - SKILL-TRACEABILITY-BUILDER
+  - SKILL-IMPACT-ANALYZER

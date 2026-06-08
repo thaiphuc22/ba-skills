@@ -1,0 +1,44 @@
+id: TASK-STRATEGY-001
+
+name: Analyze Current State
+
+knowledge_area: KA-STRATEGY
+
+purpose: >
+  Understand existing operational processes,
+  systems, constraints and capability limitations.
+
+business_value:
+  - identify_root_causes
+  - reveal_capability_gaps
+  - support_future_state_design
+
+trigger_conditions:
+  - transformation_initiated
+  - optimization_requested
+
+inputs:
+  - current_process_documents
+  - operational_metrics
+  - stakeholder_feedback
+
+outputs:
+  - current_state_assessment
+  - capability_gap_analysis
+  - operational_pain_points
+
+execution_steps:
+  - analyze_existing_processes
+  - identify_manual_operations
+  - detect_bottlenecks
+  - evaluate_system_limitations
+  - identify_root_causes
+
+related_skills:
+  - SKILL-PROCESS-ANALYZER
+  - SKILL-GAP-ANALYZER
+  - SKILL-BOTTLENECK-DETECTOR
+
+validation_rules:
+  - pain_points_have_evidence
+  - gaps_linked_to_business_impact

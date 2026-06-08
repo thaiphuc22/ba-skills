@@ -1,0 +1,59 @@
+id:
+name:
+knowledge_area:
+
+purpose:
+
+business_value:
+
+trigger_conditions:
+preconditions:
+
+inputs:
+outputs:
+
+input_artifacts:
+output_artifacts:
+
+stakeholders:
+
+execution_steps:
+
+decision_points:
+
+validation_rules:
+
+completion_criteria:
+
+failure_conditions:
+
+related_techniques:
+
+related_skills:
+
+upstream_tasks:
+downstream_tasks:
+
+automation_feasibility:
+
+human_review_required:
+
+confidence_threshold:
+
+governance_requirements:
+
+metrics:
+
+risk_patterns:
+
+domain_specialization:
+
+
+
+# Field	Ý nghĩa
+# problem_types	Technique giải loại problem nào
+# reasoning_patterns	Cognitive strategy
+# decision_logic	Khi nào dùng
+# compatible_techniques	Technique composition
+# common_failure_patterns	Anti-pattern detection
+# confidence_scoring	AI reliability evaluation

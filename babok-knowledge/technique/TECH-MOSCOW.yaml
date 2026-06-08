@@ -1,0 +1,32 @@
+id: TECH-MOSCOW
+
+name: MoSCoW Prioritization
+
+category: prioritization
+
+purpose: >
+  Prioritize requirements based on
+  delivery criticality and business value.
+
+problem_types:
+  - backlog_prioritization
+  - release_planning
+  - scope_management
+
+reasoning_patterns:
+  - assess_business_value
+  - assess_operational_impact
+  - assess_delivery_urgency
+  - assess_dependency_criticality
+
+validation_rules:
+  - every_requirement_prioritized
+  - no_everything_is_must_have
+
+automation_potential:
+  scoring: high
+  dependency_analysis: medium
+
+recommended_ai_skills:
+  - SKILL-PRIORITY-SCORER
+  - SKILL-DEPENDENCY-ANALYZER

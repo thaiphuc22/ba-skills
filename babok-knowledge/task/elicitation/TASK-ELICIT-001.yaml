@@ -1,0 +1,141 @@
+id: TASK-ELICIT-001
+
+name: Conduct Elicitation
+
+knowledge_area: KA-ELICITATION
+
+purpose: >
+  Discover stakeholder needs, expectations,
+  constraints and operational pain points.
+
+business_value:
+  - uncover_hidden_requirements
+  - reduce_requirement_gap
+  - improve_solution_alignment
+
+trigger_conditions:
+  - project_initiated
+  - new_module_requested
+  - unclear_requirements_detected
+
+preconditions:
+  - stakeholder_registry_available
+  - business_scope_defined
+
+inputs:
+  - stakeholder_registry
+  - project_scope
+  - current_process_documents
+  - business_problem_statement
+
+outputs:
+  - elicitation_notes
+  - discovered_requirements
+  - assumptions
+  - open_questions
+  - pain_points
+
+input_artifacts:
+  - ART-PROJECT-SCOPE
+  - ART-ASIS-PROCESS
+
+output_artifacts:
+  - ART-ELICITATION-NOTES
+  - ART-QUESTION-LIST
+  - ART-INITIAL-REQUIREMENTS
+
+stakeholders:
+  - business_users
+  - process_owners
+  - product_owner
+  - operations_team
+
+execution_steps:
+  - identify_stakeholders
+  - analyze_existing_documents
+  - generate_elicitation_questions
+  - conduct_interviews
+  - extract_requirements
+  - identify_ambiguities
+  - summarize_findings
+  - validate_understanding
+
+decision_points:
+  - requirement_conflict_detected
+  - insufficient_information
+  - unclear_business_goal
+
+validation_rules:
+  - every_requirement_has_source
+  - all_open_questions_logged
+  - assumptions_explicitly_marked
+  - no_duplicate_requirements
+
+completion_criteria:
+  - stakeholder_confirmation_received
+  - major_business_flows_identified
+  - open_questions_documented
+
+failure_conditions:
+  - conflicting_requirements_unresolved
+  - missing_key_stakeholders
+  - vague_business_objectives
+
+related_techniques:
+  - TECH-INTERVIEW
+  - TECH-WORKSHOP
+  - TECH-OBSERVATION
+  - TECH-BRAINSTORMING
+
+related_skills:
+  - SKILL-QUESTION-GENERATOR
+  - SKILL-REQUIREMENT-EXTRACTOR
+  - SKILL-MEETING-SUMMARIZER
+  - SKILL-AMBIGUITY-DETECTOR
+
+upstream_tasks:
+  - TASK-PLAN-001
+
+downstream_tasks:
+  - TASK-RADD-001
+  - TASK-LIFECYCLE-001
+
+automation_feasibility:
+  documentation: high
+  extraction: high
+  facilitation: medium
+  negotiation: very_low
+
+human_review_required: true
+
+confidence_threshold: 0.82
+
+governance_requirements:
+  - stakeholder_traceability
+  - approval_required
+
+metrics:
+  - elicitation_cycle_time
+  - requirement_clarity_score
+  - stakeholder_confirmation_rate
+
+risk_patterns:
+  - hidden_assumptions
+  - silent_stakeholders
+  - incomplete_process_coverage
+
+domain_specialization:
+  erp:
+    focus:
+      - workflow_exceptions
+      - approval_hierarchy
+
+  lms:
+    focus:
+      - learning_paths
+      - certification_rules
+
+  oms:
+    focus:
+      - fulfillment_logic
+      - carrier_selection_rules

@@ -1,0 +1,45 @@
+id: ART-USE-CASE
+
+name: Use Case
+
+category: functional_specification
+
+purpose: >
+  Describe actor-system interactions
+  including main flow, alternative flow
+  and exception handling.
+
+mandatory_sections:
+  - usecase_id
+  - actors
+  - preconditions
+  - main_flow
+  - alternative_flows
+  - exception_flows
+  - postconditions
+
+validation_rules:
+  - actor_defined
+  - all_flows_numbered
+  - exceptions_documented
+  - postconditions_defined
+
+traceability_rules:
+  - linked_to_business_goal
+  - linked_to_test_cases
+  - linked_to_business_rules
+
+common_failure_patterns:
+  - missing_exception_flows
+  - ui_steps_instead_of_business_behavior
+  - actor_confusion
+
+automation_potential:
+  usecase_generation: high
+  actor_extraction: high
+  exception_detection: medium
+
+recommended_ai_skills:
+  - SKILL-USECASE-GENERATOR
+  - SKILL-FLOW-VALIDATOR
+  - SKILL-EDGECASE-DETECTOR

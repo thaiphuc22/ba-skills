@@ -1,0 +1,39 @@
+id: ART-ACCEPTANCE-CRITERIA
+
+name: Acceptance Criteria
+
+category: validation_specification
+
+purpose: >
+  Define measurable conditions
+  required for requirement acceptance.
+
+mandatory_sections:
+  - ac_id
+  - related_requirement
+  - scenario
+  - expected_result
+
+validation_rules:
+  - testable
+  - measurable
+  - linked_to_requirement
+
+quality_criteria:
+  - edge_cases_defined
+  - validation_explicit
+  - deterministic_outcome
+
+common_failure_patterns:
+  - vague_expectation
+  - missing_negative_cases
+  - untestable_condition
+
+automation_potential:
+  ac_generation: very_high
+  edge_case_detection: high
+  scenario_generation: high
+
+recommended_ai_skills:
+  - SKILL-AC-GENERATOR
+  - SKILL-EDGECASE-DETECTOR

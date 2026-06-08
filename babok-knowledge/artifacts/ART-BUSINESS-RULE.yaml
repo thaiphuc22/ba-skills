@@ -1,0 +1,48 @@
+id: ART-BUSINESS-RULE
+
+name: Business Rule
+
+category: business_logic
+
+purpose: >
+  Define explicit operational policies,
+  validations and decision logic.
+
+mandatory_sections:
+  - rule_id
+  - rule_name
+  - condition
+  - action
+  - source
+  - priority
+
+validation_rules:
+  - condition_defined
+  - action_defined
+  - no_conflicting_rules
+  - rule_source_traceable
+
+quality_criteria:
+  - atomic_rule
+  - deterministic
+  - non_ambiguous
+
+traceability_rules:
+  - linked_to_requirement
+  - linked_to_process
+  - linked_to_test_case
+
+common_failure_patterns:
+  - hidden_conditions
+  - duplicated_logic
+  - contradictory_actions
+
+automation_potential:
+  rule_extraction: very_high
+  conflict_detection: very_high
+  normalization: high
+
+recommended_ai_skills:
+  - SKILL-BR-EXTRACTOR
+  - SKILL-RULE-CONFLICT-DETECTOR
+  - SKILL-RULE-NORMALIZER

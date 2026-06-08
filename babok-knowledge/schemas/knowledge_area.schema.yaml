@@ -1,0 +1,49 @@
+id:
+name:
+short_name:
+category:
+description:
+
+objectives:
+capabilities:
+core_responsibilities:
+
+primary_inputs:
+primary_outputs:
+
+related_tasks:
+related_techniques:
+related_artifacts:
+
+upstream_dependencies:
+downstream_dependencies:
+
+governance_requirements:
+quality_attributes:
+
+automation_potential:
+human_intensive_areas:
+
+recommended_ai_skills:
+
+domain_relevance:
+
+success_metrics:
+
+risk_areas:
+
+
+# Ý nghĩa từng field
+# Field	Ý nghĩa
+# objectives	Business outcomes
+# capabilities	Atomic BA capabilities
+# primary_inputs	Dữ liệu đầu vào
+# primary_outputs	Deliverables
+# upstream_dependencies	Task/KA cần trước
+# downstream_dependencies	KA bị ảnh hưởng sau
+# automation_potential	Mức AI automation
+# human_intensive_areas	Chỗ cần human judgment
+# recommended_ai_skills	Skill registry mapping
+# domain_relevance	ERP/LMS/OMS relevance
+# success_metrics	KPI đánh giá
+# risk_areas	Failure patterns

@@ -1,0 +1,33 @@
+id: KA-SOLUTION-EVAL
+
+name: Solution Evaluation
+
+short_name: Solution Evaluation
+
+category: optimization
+
+description: >
+  Assess solution performance, identify gaps
+  and recommend improvements.
+
+objectives:
+  - evaluate_solution_effectiveness
+  - measure_business_value
+  - identify_performance_issues
+  - recommend_optimization
+
+capabilities:
+  - kpi_analysis
+  - root_cause_analysis
+  - bottleneck_detection
+  - adoption_analysis
+
+recommended_ai_skills:
+  - SKILL-KPI-ANALYZER
+  - SKILL-BOTTLENECK-DETECTOR
+  - SKILL-SOLUTION-AUDITOR
+
+risk_areas:
+  - low_user_adoption
+  - hidden_operational_issues
+  - unmeasured_business_value

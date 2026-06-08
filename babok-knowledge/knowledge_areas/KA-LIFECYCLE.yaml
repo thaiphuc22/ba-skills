@@ -1,0 +1,55 @@
+id: KA-LIFECYCLE
+
+name: Requirements Life Cycle Management
+
+short_name: Requirement Lifecycle
+
+category: governance
+
+description: >
+  Manage requirements from creation through
+  approval, change, traceability and retirement.
+
+objectives:
+  - maintain_requirement_traceability
+  - control_requirement_changes
+  - prioritize_requirements
+  - ensure_requirement_consistency
+
+capabilities:
+  - traceability_management
+  - impact_analysis
+  - version_control
+  - prioritization
+  - dependency_management
+
+core_responsibilities:
+  - maintain_rtm
+  - analyze_requirement_changes
+  - manage_requirement_versions
+  - ensure_end_to_end_traceability
+
+primary_inputs:
+  - approved_requirements
+  - change_requests
+  - test_cases
+
+primary_outputs:
+  - traceability_matrix
+  - impact_assessment
+  - prioritized_backlog
+
+related_techniques:
+  - TECH-MOSCOW
+  - TECH-TRACEABILITY
+  - TECH-IMPACT-ANALYSIS
+
+recommended_ai_skills:
+  - SKILL-TRACEABILITY-BUILDER
+  - SKILL-IMPACT-ANALYZER
+  - SKILL-DEPENDENCY-DETECTOR
+
+risk_areas:
+  - orphan_requirements
+  - uncontrolled_scope_growth
+  - missing_traceability

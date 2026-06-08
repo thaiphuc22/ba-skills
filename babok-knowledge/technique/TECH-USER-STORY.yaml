@@ -1,0 +1,43 @@
+id: TECH-USER-STORY
+
+name: User Story
+
+category: agile_requirement_definition
+
+purpose: >
+  Represent user-centered functional requirements
+  in lightweight agile format.
+
+problem_types:
+  - agile_requirements
+  - feature_definition
+  - backlog_management
+
+best_used_for:
+  - agile_projects
+  - iterative_delivery
+  - feature_splitting
+
+not_recommended_for:
+  - enterprise_governance_heavy_projects
+  - deeply_regulated_systems
+
+reasoning_patterns:
+  - identify_actor
+  - identify_goal
+  - identify_business_value
+
+validation_rules:
+  - follows_template
+  - satisfies_INVEST
+  - acceptance_criteria_present
+
+automation_potential:
+  story_generation: very_high
+  story_splitting: high
+  duplicate_detection: medium
+
+recommended_ai_skills:
+  - SKILL-USER-STORY-GENERATOR
+  - SKILL-STORY-SPLITTER
+  - SKILL-INVEST-VALIDATOR
